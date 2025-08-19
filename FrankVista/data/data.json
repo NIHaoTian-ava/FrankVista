@@ -1,0 +1,37 @@
+{
+  "photos": [
+    {
+      "id": 1,
+      "src": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "title": "波音747",
+      "description": "在首都机场",
+      "tags": "波音, 首都机场",
+      "category": "波音",
+      "likes": 0,
+      "comments": [],
+      "username": "Guest",
+      "timestamp": 1697673600000
+    },
+    {
+      "id": 2,
+      "src": "https://images.unsplash.com/photo-1515859006895-8a8f4a1bc825",
+      "title": "空客A380",
+      "description": "在希思罗机场",
+      "tags": "空客, 希思罗",
+      "category": "空客",
+      "likes": 0,
+      "comments": [],
+      "username": "Guest",
+      "timestamp": 1697673600000
+    }
+  ],
+  "threads": [],
+  "users": {
+    "Guest": {
+      "username": "Guest",
+      "uploaded": 2,
+      "likes": 0,
+      "avatar": "https://via.placeholder.com/100"
+    }
+  }
+}
